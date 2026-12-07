@@ -1,0 +1,21 @@
+/* c669 (Claude): Skirmish faction livery - one line per faction of skirmish_factions.def (matched by name).
+   skin  = code of a camo in heatx tables\SkinsTable.tbl (the 'Mech record byte +0x120; '_' = none):
+           '0'-'9' Ops colours / Warpaint / TreeLine, 'a' TigerGold, 'b' Savanna, 'c' Swamp, 'd' DesertPink,
+           'e' RoyalHarrier, 'f' Jungle, 'g' Panzer, 'h' Snow, 'i' LowlightUrban, 'j' BrokenDesert, 'k' RedBrush,
+           'l' Sabre, 'm' Chariot, 'n' Giraffe, '!' BlackLegion, '^' Shards, '#' Refraction, '$' CrackedUp,
+           '%' Ashen, 'o' SteinerWoodland, 'p' SteinerArctic, 'q' SteinerDesert, 'r' HighDesert, 's' BeachLanding,
+           't' ArcticStorm, 'u'-'z' Arrogant
+   decal = Content\Textures\stockdecals\decal_NN.tga (team + pilot insignia, record +0x124 / +0x128; Faction
+           warfare only, your 'Mech too; shown on the Skirmish screen). c670: user's picks for Davion Loyalists 0,
+           Federated Commonwealth 2, Clan Wolf 11, Davion Guards 2, Black Knight Legion 32. Contact sheet of all 64: claude_c669\decals_sheet.png */
+SKIRMISH_LIVERY("Davion Loyalists",       'e',   0)
+SKIRMISH_LIVERY("Steiner Loyalists",      'o',  3)
+SKIRMISH_LIVERY("Federated Commonwealth", 'l',   2)
+SKIRMISH_LIVERY("Draconis Combine",       'k',  4)
+SKIRMISH_LIVERY("Black Knight Legion",    '!', 32)
+SKIRMISH_LIVERY("Donegal Guards",         'q',  1)
+SKIRMISH_LIVERY("Davion Guards",          'm',  2)
+SKIRMISH_LIVERY("Clan Wolf",              'i', 11)
+SKIRMISH_LIVERY("Clan Jade Falcon",       'f', 12)
+SKIRMISH_LIVERY("Clan Ghost Bear",        'h', 16)
+SKIRMISH_LIVERY("Clan Nova Cat",          '%', 14)
